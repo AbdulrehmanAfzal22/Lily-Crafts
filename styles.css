@@ -1075,3 +1075,85 @@ h2{font-size:clamp(2.25rem,4.4vw,4.2rem)}
   .footer-wordmark{font-size:17.5vw;height:.9em}
 }
 @media(prefers-reduced-motion:reduce){.hero-piece,.product-card,.social-card{animation:none;transition:none}}
+
+/* Handwritten display type with a scroll-revealed pastel highlight. */
+:root {
+  --display: "Caveat", cursive;
+  --heading-highlight: #f4c1d7;
+  --heading-highlight-ink: #48243a;
+}
+:root[data-theme="dark"] {
+  --heading-highlight: #76516f;
+  --heading-highlight-ink: #fff2f7;
+}
+h1, h2 {
+  font-family: var(--display);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: 0;
+}
+h1 { font-size: clamp(3.65rem, 8.5vw, 6.75rem); }
+h2 { font-size: clamp(2.9rem, 5.2vw, 4.65rem); }
+.hero h1 { font-size: clamp(3.65rem, 8.5vw, 6.65rem); }
+.brand, .footer-brand { font-family: var(--display); letter-spacing: 0; }
+.product-label strong { font-family: var(--body); }
+.footer-main h2 {
+  margin: 0 0 0.4rem;
+  color: var(--footer-text);
+  font: 600 clamp(1.65rem, 2.2vw, 2rem)/1.05 var(--display);
+  letter-spacing: 0;
+}
+.newsletter-card h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  line-height: 1.05;
+}
+:root h1 em,
+:root h2 em,
+:root .newsletter-card h3 em {
+  color: var(--heading-highlight-ink);
+  font-style: normal;
+  font-weight: 600;
+  background-image: linear-gradient(
+    transparent 56%,
+    color-mix(in srgb, var(--heading-highlight) 88%, transparent) 56% 94%,
+    transparent 94%
+  );
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding-inline: 0.035em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+:root #shop-title em { color: var(--heading-highlight-ink); }
+.footer-wordmark {
+  width: 100%;
+  height: 0.98em;
+  overflow: hidden;
+  color: var(--brand);
+  font: 600 clamp(3rem, 17vw, 14.5rem)/1 var(--display);
+  letter-spacing: -0.045em;
+  padding-inline: 0.1em;
+  text-align: center;
+}
+.footer-wordmark em { color: inherit; font-weight: 600; }
+@media (prefers-reduced-motion: no-preference) {
+  :root.scroll-reveal-ready h1 em,
+  :root.scroll-reveal-ready h2 em,
+  :root.scroll-reveal-ready .newsletter-card h3 em {
+    background-size: 0 100%;
+    transition: none;
+  }
+  :root .has-entered h1 em,
+  :root .has-entered h2 em,
+  :root .has-entered .newsletter-card h3 em,
+  :root .newsletter-card.has-entered h3 em {
+    background-size: 100% 100%;
+    transition: background-size 760ms cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+}
+@media (max-width: 600px) {
+  .hero h1 { font-size: clamp(3.05rem, 11.5vw, 4.15rem); }
+  .footer-wordmark { font-size: clamp(3rem, 17vw, 7rem); }
+}

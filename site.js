@@ -73,6 +73,7 @@ if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
       observer.unobserve(entry.target);
     }
   }, {rootMargin: '0px 0px -24px', threshold: 0.04});
+  document.documentElement.classList.add('scroll-reveal-ready');
   entrances.forEach(entrance => entranceObserver.observe(entrance));
 }
 

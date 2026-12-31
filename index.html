@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Lily Crafts, personalised name keyrings, wobble heads, party favours and handmade keepsakes from Victoria, Australia.">
+  <meta name="theme-color" content="#fff7fa">
+  <title>Lily Crafts | Personalised Gifts & Party Favours</title>
+  <link rel="icon" href="assets/lily-logo.jpg" type="image/jpeg">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalogue.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Lily Crafts home">
+        <span class="brand-mark"><img src="assets/lily-logo.jpg" alt="" width="150" height="150"></span>
+        <span>Lily <em>Crafts</em></span>
+      </a>
+      <nav class="nav" id="navigation" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#best-sellers">Featured pieces</a>
+        <a href="#new-arrivals">New arrivals</a>
+        <a href="#instagram">Instagram</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false" title="Switch colour theme">
+          <span class="moon" aria-hidden="true"></span><span class="sun" aria-hidden="true">☼</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-copy">
+        <p class="hero-eyebrow">Handmade &amp; personalised in Victoria, Australia</p>
+        <h1 id="hero-title">Little things, <em>big smiles.</em></h1>
+        <p class="hero-intro">Personalised keepsakes and party details for the moments that matter.</p>
+      </div>
+      <div class="hero-clothesline hero-clothesline--upper" aria-label="First row of personalised creations" role="group">
+        <button type="button" class="hero-piece hero-piece--blue-flower-bag" data-hero-product data-product-id="DhOpP2qk0FF">
+          <img src="assets/products/DhOpP2qk0FF.webp" alt="Colour-pop name keyrings">
+          <span class="hero-caption" aria-hidden="true">Name keyrings</span>
+        </button>
+        <button type="button" class="hero-piece hero-piece--fluffy-bunny" data-hero-product data-product-id="DhRyf7Xk0Xh">
+          <img src="assets/products/DhRyf7Xk0Xh.webp" alt="Custom couple wobble heads">
+          <span class="hero-caption" aria-hidden="true">Wobble heads</span>
+        </button>
+        <button type="button" class="hero-piece hero-piece--crossbody-bunny" data-hero-product data-product-id="Dg9HwrbE0qP">
+          <img src="assets/products/Dg9HwrbE0qP.webp" alt="Pink personalised name keyrings">
+          <span class="hero-caption" aria-hidden="true">Pink name charms</span>
+        </button>
+        <button type="button" class="hero-piece hero-piece--pink-button" data-hero-product data-product-id="DgoUfIChtam">
+          <img src="assets/products/DgoUfIChtam.webp" alt="Personalised name cake topper">
+          <span class="hero-caption" aria-hidden="true">Cake toppers</span>
+        </button>
+      </div>
+      <div class="hero-clothesline hero-clothesline--lower" aria-label="Second row of personalised creations" role="group">
+        <button type="button" class="hero-piece hero-piece--rose-bow-bag" data-hero-product data-product-id="Dhk4rINE-kw">
+          <img src="assets/products/Dhk4rINE-kw.webp" alt="Custom party chip bags">
+          <span class="hero-caption" aria-hidden="true">Party favours</span>
+        </button>
+        <button type="button" class="hero-piece hero-piece--blue-heart-cardigan" data-hero-product data-product-id="DhBts2Qkw14">
+          <img src="assets/products/DhBts2Qkw14.webp" alt="Pastel chunky keyrings">
+          <span class="hero-caption" aria-hidden="true">Chunky keyrings</span>
+        </button>
+        <button type="button" class="hero-piece hero-piece--seaside-tote" data-hero-product data-product-id="DgtzB5JE7dU">
+          <img src="assets/products/DgtzB5JE7dU.webp" alt="Personalised party stickers">
+          <span class="hero-caption" aria-hidden="true">Stickers</span>
+        </button>
+      </div>
+      <div class="shell hero-bottom">
+        <div class="actions">
+          <a class="button button-primary" href="#shop">Explore the shop</a>
+          <a class="button button-outline" href="https://www.instagram.com/lilycraftsss_/" target="_blank" rel="noopener noreferrer">Find us on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured" id="best-sellers" aria-labelledby="best-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <h2 id="best-title">Featured <em>pieces</em></h2>
+            <p>Made for your favourite people, moments and celebrations.</p>
+          </div>
+          <a class="button button-outline" href="#shop">View all pieces</a>
+        </div>
+        <div class="product-grid featured-grid" id="featured-grid"></div>
+        <div class="grid-pager" id="featured-pager" aria-label="Featured pieces pages"></div>
+      </div>
+    </section>
+
+    <section class="category-section" aria-labelledby="category-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="category-title">Shop by <em>category</em></h2>
+          <a class="button button-outline" href="#shop" data-show-all>Shop all</a>
+        </div>
+        <div class="category-grid" id="category-tiles"></div>
+      </div>
+    </section>
+
+    <section class="shop" id="shop" aria-labelledby="shop-title">
+      <div class="shell">
+        <div class="section-heading discovery-heading">
+          <h2 id="shop-title">Find your next <em>little joy.</em></h2>
+          <button class="button button-outline" id="catalogue-motion" type="button" aria-controls="product-grid" hidden>Pause animation</button>
+        </div>
+        <div class="filters discovery-filters" id="category-filters" role="group" aria-label="Filter products"></div>
+        <p class="sr-only" id="product-count" role="status"></p>
+        <noscript><p>Turn on JavaScript to browse the collection, or visit <a href="https://www.instagram.com/lilycraftsss_/">Lily Crafts on Instagram</a>.</p></noscript>
+      </div>
+      <div class="product-grid moving-catalogue" id="product-grid" aria-labelledby="shop-title"></div>
+      <div class="shell grid-pager" id="product-pager" aria-label="Shop pages"></div>
+    </section>
+
+    <section class="arrivals" id="new-arrivals" aria-labelledby="arrivals-title">
+      <div class="shell">
+        <div class="section-heading arrivals-heading">
+          <h2 id="arrivals-title">New <em>Arrivals</em></h2>
+          <a class="arrivals-all" href="#shop" data-show-all>See all products</a>
+        </div>
+        <div class="arrivals-toolbar">
+          <p>Scroll to discover more</p>
+          <div class="social-controls">
+            <button class="icon-button" type="button" aria-label="Previous new arrivals" aria-controls="arrivals-rail" disabled>‹</button>
+            <button class="icon-button" type="button" aria-label="Next new arrivals" aria-controls="arrivals-rail">›</button>
+          </div>
+        </div>
+        <div class="arrivals-rail" id="arrivals-rail" role="region" aria-label="New Arrivals carousel" tabindex="0"></div>
+      </div>
+    </section>
+
+    <section class="instagram" id="instagram" aria-labelledby="instagram-title">
+      <span class="section-wave instagram-wave" aria-hidden="true"></span>
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <h2 id="instagram-title">From our <em>Instagram</em></h2>
+            <p>Reels and posts from Lily Crafts.</p>
+          </div>
+          <div class="social-controls">
+            <button class="icon-button" type="button" aria-label="Previous Instagram item" aria-controls="social-rail" disabled>‹</button>
+            <button class="icon-button" type="button" aria-label="Next Instagram item" aria-controls="social-rail">›</button>
+          </div>
+        </div>
+        <div class="social-rail" id="social-rail" role="region" tabindex="0" aria-label="Instagram reels and posts"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+    <span class="section-wave" aria-hidden="true"></span>
+    <div class="shell newsletter-inner">
+      <div>
+        <h2 id="newsletter-title">Notes from <em>the studio</em></h2>
+        <p>Colourful new creations, personalised gifts and little moments worth celebrating.</p>
+      </div>
+      <div class="newsletter-card">
+        <span class="newsletter-icon" aria-hidden="true">✉</span>
+        <h3>Keep me in the loop</h3>
+        <form class="newsletter-form" aria-describedby="newsletter-status">
+          <label for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" disabled>
+          <button class="button button-primary" type="submit" disabled>Subscribe</button>
+        </form>
+        <p id="newsletter-status">Email sign-ups are coming soon.</p>
+        <a class="button button-outline newsletter-instagram" href="https://www.instagram.com/lilycraftsss_/" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="section-wave" aria-hidden="true"></span>
+    <div class="shell footer-main">
+      <div class="footer-identity">
+        <a class="footer-brand" href="./">
+          <img src="assets/lily-logo.jpg" alt="" width="150" height="150" loading="lazy">
+          <span>Lily <em>Crafts</em></span>
+        </a>
+        <p class="footer-tagline">Made for your favourite moments.<br>Handmade in Victoria, Australia.</p>
+      </div>
+      <nav aria-label="Footer shop navigation">
+        <h2>Explore</h2>
+        <a href="#shop">Shop all</a>
+        <a href="#best-sellers">Featured pieces</a>
+      </nav>
+      <nav aria-label="Footer studio navigation">
+        <h2>The studio</h2>
+        <a href="#newsletter">Newsletter</a>
+        <a href="https://www.instagram.com/lilycraftsss_/" target="_blank" rel="noopener noreferrer">@lilycraftsss_</a>
+      </nav>
+    </div>
+    <div class="shell footer-bottom">
+      <small>Lily Crafts · Victoria, Australia · AU &amp; international shipping</small>
+      <a class="footer-download" href="downloads/lily-crafts-website.zip" download>Download website</a>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">Lily <em>Crafts</em></div>
+  </footer>
+
+  <a class="floating-mascot" href="#top" aria-label="Back to top" hidden>
+    <span class="brand-mark"><img src="assets/lily-logo.jpg" alt="" width="150" height="150"></span>
+  </a>
+
+  <dialog class="item-dialog" aria-labelledby="viewer-title">
+    <header class="dialog-header">
+      <h2 id="viewer-title">Preview</h2>
+      <form method="dialog"><button class="icon-button" type="submit" aria-label="Close preview">×</button></form>
+    </header>
+    <div class="dialog-body"></div>
+  </dialog>
+</body>
+</html>
